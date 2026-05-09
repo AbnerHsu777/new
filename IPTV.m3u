@@ -1,0 +1,298 @@
+{\rtf1\ansi\ansicpg936\cocoartf2868
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fmodern\fcharset0 Courier;\f1\fnil\fcharset0 HelveticaNeue;}
+{\colortbl;\red255\green255\blue255;\red38\green38\blue38;\red255\green255\blue255;\red49\green55\blue73;
+\red139\green139\blue139;}
+{\*\expandedcolortbl;;\cssrgb\c20000\c20000\c20000;\cssrgb\c100000\c100000\c100000;\cssrgb\c25098\c28235\c35686;
+\cssrgb\c61569\c61569\c61569;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 #EXTM3U x-tvg-url="https://live.fanmingming.com/e.xml"\
+#EXTINF:-1 tvg-name="CCTV1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-1 \u32508 \u21512 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN111128BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUU6FFmRK8Hl0ytyd5e5kWGEwoDIwMxbrlyyVy9x6ZDKnldIYKOjBOUjRyoym5n7Kg0yIYstFTUfqtC14fzxhy5Y\
+#EXTINF:-1 tvg-name="CCTV2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-2 \u36130 \u32463 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN5000036BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSpr1AVNI633ampcuzdN%2BfGVSARKsxkWGZw7vFUuOj2QZHeRzosIxVbl7i2QHFATHA3k5wDWG1qHkZQAleNv%2FbI\
+#EXTINF:-1 tvg-name="CCTV3" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-3 \u32508 \u33402 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638727c125355/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSPTZ4CK5oLfjaEYe9dogNMUNNEYLCPUtKY62j1Wp5u04wipypKUQ1TTuR2lXvBl5YpHqBJmlA19x22TD9bUOjk\
+#EXTINF:-1 tvg-name="CCTV4" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-4 \u20013 \u25991 \u22269 \u38469 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN5000037BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSpr1AVNI633ampcuzdN%2BfH0ZQXwaiVktPr6ILPKXqwOUC2ZXft7ZULN6h9qLQPFOTSlVTfophiKaMb8h1kPV74\
+#EXTINF:-1 tvg-name="CCTV5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-5 \u20307 \u32946 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638727e617ca0/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSPTZ4CK5oLfjaEYe9dogNMSXw4ajlL%2FoUYC2RZQQDco6uQSifXBocz5ID6RePfIKQ4rFWiHjq%2FeZoDmrzW%2FKlw\
+#EXTINF:-1 tvg-name="CCTV5PLUS" tvg-logo="https://live.fanmingming.com/tv/CCTV5+.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-5+ \u20307 \u32946 \u36187 \u20107 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63872908d48f9/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSBx06ZL9Bo6JOM%2BSTjxZRK254G1jtietGzDaHvFNRtjXOvFnbf%2BTao33JqYlfMYYn2z3agOn9gvNMT9KmBaR9o\
+#EXTINF:-1 tvg-name="CCTV6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-6 \u30005 \u24433 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638728804b1f9/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUdDh4EPdDnvGlSBkYaxFdazJhFQmuq4XUiks9ZrIlJN%2BknLs8H%2BSxcDXy%2BTesEc8Q0KCN89MjYoj85Sol1kbKI4\
+#EXTINF:-1 tvg-name="CCTV7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-7 \u22269 \u38450 \u20891 \u20107 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN5000038BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSpr1AVNI633ampcuzdN%2BfHYKFve4MwNzRa0jPXeHjqnBjPmzSdKDNWNHhnZSaMGCXKmdx8d%2BnYdhVK5ge22ot4\
+#EXTINF:-1 tvg-name="CCTV8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-8 \u30005 \u35270 \u21095 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638728970aa82/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUdDh4EPdDnvGlSBkYaxFdaymid9ta2tVUW0%2FdVrFqszC1EVEkAbpip1IYxn%2Ba2aA%2BVAihIiw9D8ejUsDbfU0K68\
+#EXTINF:-1 tvg-name="CCTV9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-9 \u32426 \u24405 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN5000039BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSpr1AVNI633ampcuzdN%2BfHArfvJF2pWpm4RxcBNhZ7j9vEUeCQte%2BbQaOGNIUEEK%2B3RBE1BC9EUsM18gnb%2FyAA\
+#EXTINF:-1 tvg-name="CCTV10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-10 \u31185 \u25945 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN3949784BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUXt3TPFwzzdHCkOT9AjSv5OuXozn3alq9%2BUx7ZLG1w9aOfkLjZvYj56D3xkOAtSOIoLsdw8c1%2BCwLDg1aS4esN4\
+#EXTINF:-1 tvg-name="CCTV11" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-11 \u25103 \u26354 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6000053BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTWDyIgRkFJBAHMhA2ayG0Qj2xHA4vdPGsjBbxSL3p%2FmAObVTfznR%2Fpc%2B76QYmLRMuL3Lj9iabhv8arW7kJe6%2F4\
+#EXTINF:-1 tvg-name="CCTV12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-12 \u31038 \u20250 \u19982 \u27861 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN5000040BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUd3JM2PCgDefrKOVZLNt0QMAmpLefguRLiOPXiDRWhxHg8yim2giTBA8RILsb%2B8Y5pkFUyZBE%2FkNJAbwncEegkU\
+#EXTINF:-1 tvg-name="CCTV13" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-13 \u26032 \u38395 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6000054BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTWDyIgRkFJBAHMhA2ayG0SuXozn3alq9%2BUx7ZLG1w9awc14iEUxQ5VsTsr5pEBsmF56tXUfsukRUpygmTCKvAI\
+#EXTINF:-1 tvg-name="CCTV14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-14 \u23569 \u20799 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN3949788BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUXt3TPFwzzdHCkOT9AjSv5PYKFve4MwNzRa0jPXeHjqnp7khdLaCMP6L4QpTf84Oz6DvCG1%2BJ81QvStkxO%2FoGm8\
+#EXTINF:-1 tvg-name="CCTV15" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-15 \u38899 \u20048 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6000055BESTVSMGSMG/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUTWDyIgRkFJBAHMhA2ayG0Tdo%2FUL80msfbhDYvoWpNl31Dy7jHvMl%2FzVUrNxhL1ek1YEGVDZ7lCg0LtKJY4Ku%2B8\
+#EXTINF:-1 tvg-name="CCTV16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-16 \u22885 \u26519 \u21305 \u20811 \
+http://[2409:8087:1a01:df::7005]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226100/index.m3u8\
+#EXTINF:-1 tvg-name="CCTV17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-17 \u20892 \u19994 \u20892 \u26449 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638728afa13b4/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUdDh4EPdDnvGlSBkYaxFdaz%2FyAI9to%2FMBBt%2FivcdSfljJ1%2FqqamWUjAiBAxNssfyBlZUDSXAIMtStS86hRHFuJM\
+#EXTINF:-1 tvg-name="CCTV4K" tvg-logo="https://live.fanmingming.com/tv/CCTV4K.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CCTV-4K \u36229 \u39640 \u28165 \
+http://27.222.3.214/liveali-tp4k.cctv.cn/live/4K10M.stream/playlist.m3u8\
+#EXTINF:-1 tvg-name="CHC\uc0\u24433 \u36855 \u30005 \u24433 " tvg-logo="https://live.fanmingming.com/tv/CHC\u24433 \u36855 \u30005 \u24433 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CHC\u24433 \u36855 \u30005 \u24433 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380764b172c9/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="CHC\uc0\u21160 \u20316 \u30005 \u24433 " tvg-logo="https://live.fanmingming.com/tv/CHC\u21160 \u20316 \u30005 \u24433 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CHC\u21160 \u20316 \u30005 \u24433 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380763222d00/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="CHC\uc0\u23478 \u24237 \u24433 \u38498 " tvg-logo="https://live.fanmingming.com/tv/CHC\u23478 \u24237 \u24433 \u38498 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CHC\u23478 \u24237 \u24433 \u38498 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63807601b19dd/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="\uc0\u20964 \u20976 \u20013 \u25991 " tvg-logo="https://live.fanmingming.com/tv/\u20964 \u20976 \u21355 \u35270 \u20013 \u25991 \u21488 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u20964 \u20976 \u20013 \u25991 \
+http://116.162.6.192/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pcc72.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20964 \u20976 \u36164 \u35759 " tvg-logo="https://live.fanmingming.com/tv/\u20964 \u20976 \u21355 \u35270 \u36164 \u35759 \u21488 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u20964 \u20976 \u36164 \u35759 \
+http://116.162.6.192/1.v.smtcdns.net/qctv.fengshows.cn/live/0701pin72.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20964 \u20976 \u39321 \u28207 " tvg-logo="https://live.fanmingming.com/tv/\u20964 \u20976 \u21355 \u35270 \u39321 \u28207 \u21488 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u20964 \u20976 \u39321 \u28207 \
+http://116.162.6.192/1.v.smtcdns.net/qctv.fengshows.cn/live/0701phk72.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u21271 \u20140 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u21271 \u20140 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u21271 \u20140 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226450/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u28246 \u21335 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u28246 \u21335 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u28246 \u21335 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226307/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u19996 \u26041 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u19996 \u26041 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u19996 \u26041 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226345/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u22235 \u24029 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u22235 \u24029 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u22235 \u24029 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226338/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u22825 \u27941 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u22825 \u27941 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u22825 \u27941 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226459/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u23433 \u24509 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u23433 \u24509 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u23433 \u24509 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226391/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u23665 \u19996 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u23665 \u19996 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u23665 \u19996 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226456/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u28145 \u22323 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u28145 \u22323 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u28145 \u22323 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226313/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u24191 \u19996 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u24191 \u19996 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u24191 \u19996 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226248/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u24191 \u35199 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u24191 \u35199 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u24191 \u35199 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226549/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27743 \u33487 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u27743 \u33487 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u27743 \u33487 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226310/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27743 \u35199 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u27743 \u35199 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u27743 \u35199 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226344/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27827 \u21271 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u27827 \u21271 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u27827 \u21271 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226406/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27827 \u21335 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u27827 \u21335 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u27827 \u21335 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226480/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u27993 \u27743 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u27993 \u27743 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226339/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u28023 \u21335 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u28023 \u21335 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u28023 \u21335 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226465/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u28246 \u21271 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u28246 \u21271 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u28246 \u21271 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226477/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u23665 \u35199 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u23665 \u35199 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u23665 \u35199 \u21355 \u35270 \
+http://[2409:8087:5e01:34::21]:6610/ZTE_CMS/00000001000000060000000000000318/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u19996 \u21335 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u19996 \u21335 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u19996 \u21335 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226341/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u36149 \u24030 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u36149 \u24030 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u36149 \u24030 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u36797 \u23425 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u36797 \u23425 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u36797 \u23425 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226546/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u37325 \u24198 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u37325 \u24198 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u37325 \u24198 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226409/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u40657 \u40857 \u27743 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u40657 \u40857 \u27743 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u40657 \u40857 \u27743 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226327/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u20869 \u33945 \u21476 \u21355 \u35270 \
+http://[2409:8087:5e01:34::20]:6610/ZTE_CMS/00000001000000060000000000000319/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u23425 \u22799 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u23425 \u22799 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u23425 \u22799 \u21355 \u35270 \
+http://[2409:8087:5e01:34::20]:6610/ZTE_CMS/00000001000000060000000000000309/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u38485 \u35199 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u38485 \u35199 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u38485 \u35199 \u21355 \u35270 \
+http://[2409:8087:5e01:34::22]:6610/ZTE_CMS/00000001000000060000000000000313/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u21513 \u26519 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u21513 \u26519 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u21513 \u26519 \u21355 \u35270 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226397/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u29976 \u32899 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u29976 \u32899 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u29976 \u32899 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225633/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20113 \u21335 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u20113 \u21335 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u20113 \u21335 \u21355 \u35270 \
+http://[2409:8087:5e01:34::22]:6610/ZTE_CMS/00000001000000060000000000000305/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u19977 \u27801 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u19977 \u27801 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u19977 \u27801 \u21355 \u35270 \
+http://[2409:8087:5e01:34::21]:6610/ZTE_CMS/08984400000000060000000000000319/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u38738 \u28023 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u38738 \u28023 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u38738 \u28023 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4002]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225628/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u26032 \u30086 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u26032 \u30086 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u26032 \u30086 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225635/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u35199 \u34255 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u35199 \u34255 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u35199 \u34255 \u21355 \u35270 \
+http://[2409:8087:5e01:34::23]:6610/ZTE_CMS/00000001000000060000000000000317/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u20853 \u22242 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u20853 \u22242 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u20853 \u22242 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226439/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u24310 \u36793 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u24310 \u36793 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u24310 \u36793 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226516/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u22823 \u28286 \u21306 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u22823 \u28286 \u21306 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u22823 \u28286 \u21306 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226442/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u23433 \u22810 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u23433 \u22810 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u23433 \u22810 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4007]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225659/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u21414 \u38376 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u21414 \u38376 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u21414 \u38376 \u21355 \u35270 \
+http://[2409:8087:5e01:34::22]:6610/ZTE_CMS/00000001000000060000000000000193/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u24247 \u24052 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u24247 \u24052 \u21355 \u35270 .png" group-title="\u21355 \u35270 \u39057 \u36947 ",\u24247 \u24052 \u21355 \u35270 \
+http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225660/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20013 \u22269 \u25945 \u32946 1\u21488 " tvg-logo="https://live.fanmingming.com/tv/CETV1.png" group-title="\u21355 \u35270 \u39057 \u36947 ",CETV-1\
+http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225652/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20013 \u22269 \u25945 \u32946 2\u21488 " tvg-logo="https://live.fanmingming.com/tv/CETV2.png" group-title="\u21355 \u35270 \u39057 \u36947 ",CETV-2\
+http://[2409:8087:1a0b:df::4013]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226425/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20013 \u22269 \u25945 \u32946 4\u21488 " tvg-logo="https://live.fanmingming.com/tv/CETV4.png" group-title="\u21355 \u35270 \u39057 \u36947 ",CETV-4\
+http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225783/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u29233 \u19978 4K"  tvg-logo="https://live.fanmingming.com/tv/\u29233 \u19978 4K.png" tvg-logo="" group-title="\u25968 \u23383 \u39057 \u36947 ",\u29233 \u19978 4K\
+http://[2409:8087:5e01:34::23]:6610/ZTE_CMS/00000001000000060000000000000459/index.m3u8?IAS\
+#EXTINF:-1 tvg-name="\uc0\u19978 \u28023 \u32426 \u23454 \u20154 \u25991 " tvg-logo="https://live.fanmingming.com/tv/\u32426 \u23454 \u20154 \u25991 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u32426 \u23454 \u20154 \u25991 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225738/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u32426 \u23454 \u31185 \u25945 " tvg-logo="https://live.fanmingming.com/tv/\u21271 \u20140 \u32426 \u23454 \u31185 \u25945 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u32426 \u23454 \u31185 \u25945 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225729/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u21170 \u29190 \u20307 \u32946 " tvg-logo="https://live.fanmingming.com/tv/\u21170 \u29190 \u20307 \u32946 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u21170 \u29190 \u20307 \u32946 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000008/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000008&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u20840 \u32426 \u23454 " tvg-logo="https://live.fanmingming.com/tv/\u20048 \u28216 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u20048 \u28216 \u39057 \u36947 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000092/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000092&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u21345 \u37239 \u21160 \u30011 " tvg-logo="https://live.fanmingming.com/tv/\u21345 \u37239 \u23569 \u20799 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u21345 \u37239 \u23569 \u20799 \
+http://[2409:8087:1a0b:df::4020]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225654/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u37329 \u40560 \u21345 \u36890 " tvg-logo="https://live.fanmingming.com/tv/\u37329 \u40560 \u21345 \u36890 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u37329 \u40560 \u21345 \u36890 \
+http://[2409:8087:1a0b:df::4008]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225653/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u37329 \u40560 \u32426 \u23454 " tvg-logo="https://live.fanmingming.com/tv/\u37329 \u40560 \u32426 \u23454 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u37329 \u40560 \u32426 \u23454 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN4766929BESTVSMGSMG/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="\uc0\u33590 " tvg-logo="https://live.fanmingming.com/tv/\u33590 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u33590 \u21451 \u39057 \u36947 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638729d8aca53/index.m3u8?AuthInfo=9kOOdBn7MFF%2F2bWjKgahUSBx06ZL9Bo6JOM%2BSTjxZRIdUCZxTtaM%2Bza0L7mJjkPMmnEhAf%2Bi68sKjzRCbPoTU0E%2B6Pia2CkRtxgPs8Tmw7I\
+#EXTINF:-1 tvg-name="\uc0\u24555 \u20048 \u22402 \u38035 " tvg-logo="https://live.fanmingming.com/tv/\u24555 \u20048 \u22402 \u38035 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u24555 \u20048 \u22402 \u38035 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638729b6002c4/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="\uc0\u21714 \u21877 \u36187 \u20107 " tvg-logo="https://live.fanmingming.com/tv/\u21714 \u21877 \u36187 \u20107 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u21714 \u21877 \u36187 \u20107 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225675/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u21714 \u21877 \u30005 \u31454 " tvg-logo="https://live.fanmingming.com/tv/\u21714 \u21877 \u30005 \u31454 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u21714 \u21877 \u30005 \u31454 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000003000000066/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000003000000066&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u20248 \u28459 \u21345 \u36890 " tvg-logo="https://live.fanmingming.com/tv/\u20248 \u28459 \u21345 \u36890 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u20248 \u28459 \u21345 \u36890 \
+http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225656/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u21704 \u21704 \u28843 \u21160 " tvg-logo="https://live.fanmingming.com/tv/\u21704 \u21704 \u28843 \u21160 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u21704 \u21704 \u28843 \u21160 \
+http://[2409:8087:1a0b:df::4001]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225657/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u40657 \u33683 \u21160 \u30011 " tvg-logo="https://live.fanmingming.com/tv/\u40657 \u33683 \u21160 \u30011 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u40657 \u33683 \u21160 \u30011 \
+http://[2409:8087:1a0b:df::4006]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225662/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u40657 \u33683 \u30005 \u24433 " tvg-logo="https://live.fanmingming.com/tv/\u40657 \u33683 \u30005 \u24433 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u40657 \u33683 \u30005 \u24433 \
+http://[2409:8087:1a0b:df::4014]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225743/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u26792 \u22253 " tvg-logo="https://live.fanmingming.com/tv/\u27827 \u21335 \u26792 \u22253 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u26792 \u22253 \u39057 \u36947 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN6380788ba7bed/index.m3u8?AuthInfo=toEYVdLfxymUP2l9NZpQI5%2BK6T7j%2FlRm%2BvbM9VO7bA0q1S1k1f36SqqriM0FZoFSAJRfCt8SS7X6sTRmXb81a8O4H%2FdroDKjLoDeaMQdyJQ\
+#EXTINF:-1 tvg-name="\uc0\u27714 \u32034 \u35760 \u24405 " tvg-logo="https://live.fanmingming.com/tv/\u27714 \u32034 \u35760 \u24405 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u27714 \u32034 \u35760 \u24405 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000004000000010/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000010&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u27714 \u32034 \u21160 \u29289 " tvg-logo="https://live.fanmingming.com/tv/\u27714 \u32034 \u21160 \u29289 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u27714 \u32034 \u21160 \u29289 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000004000000009/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000009&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u27714 \u32034 \u31185 \u23398 " tvg-logo="https://live.fanmingming.com/tv/\u27714 \u32034 \u31185 \u23398 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u27714 \u32034 \u31185 \u23398 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000004000000011/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000011&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u27714 \u32034 \u29983 \u27963 " tvg-logo="https://live.fanmingming.com/tv/\u27714 \u32034 \u29983 \u27963 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u27714 \u32034 \u29983 \u27963 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000004000000008/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000004000000008&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="newtv\uc0\u36229 \u32423 \u20307 \u32946 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u36229 \u32423 \u20307 \u32946 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u36229 \u32423 \u20307 \u32946 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225715/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u36229 \u32423 \u30005 \u24433 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u36229 \u32423 \u30005 \u24433 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u36229 \u32423 \u30005 \u24433 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225717/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u36229 \u32423 \u30005 \u35270 \u21095 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u36229 \u32423 \u30005 \u35270 \u21095 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u36229 \u32423 \u35270 \u21095 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225716/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u19996 \u21271 \u28909 \u21095 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u19996 \u21271 \u28909 \u21095 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u19996 \u21271 \u28909 \u21095 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225741/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u28023 \u22806 \u21095 \u22330 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u28023 \u22806 \u21095 \u22330 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u28023 \u22806 \u21095 \u22330 \
+http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225671/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u20013 \u22269 \u21151 \u22827 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u20013 \u22269 \u21151 \u22827 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u20013 \u22269 \u21151 \u22827 \
+http://[2409:8087:1a0b:df::4001]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225681/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u20891 \u26053 \u21095 \u22330 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u20891 \u26053 \u21095 \u22330 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u20891 \u26053 \u21095 \u22330 \
+http://[2409:8087:1a0b:df::4018]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225676/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u24778 \u24730 \u24748 \u30097 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u24778 \u24730 \u24748 \u30097 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u24778 \u24730 \u24748 \u30097 \
+http://[2409:8087:1a0b:df::4002]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225665/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u28526 \u22920 \u36771 \u23110 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u28526 \u22920 \u36771 \u23110 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u28526 \u22920 \u36771 \u23110 \
+http://[2409:8087:1a0b:df::4007]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225685/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u31934 \u21697 \u20307 \u32946 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u31934 \u21697 \u20307 \u32946 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u31934 \u21697 \u20307 \u32946 \
+http://[2409:8087:1a0b:df::4004]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225674/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u31934 \u21697 \u32426 \u24405 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u31934 \u21697 \u32426 \u24405 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u31934 \u21697 \u32426 \u24405 \
+http://[2409:8087:1a0b:df::4007]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225672/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u23478 \u24237 \u21095 \u22330 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u23478 \u24237 \u21095 \u22330 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u23478 \u24237 \u21095 \u22330 \
+http://[2409:8087:1a0b:df::4007]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225677/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u31934 \u21697 \u22823 \u21095 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u31934 \u21697 \u22823 \u21095 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u31934 \u21697 \u22823 \u21095 \
+http://[2409:8087:1a0b:df::4001]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225670/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u20891 \u20107 \u35780 \u35770 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u20891 \u20107 \u35780 \u35770 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u20891 \u20107 \u35780 \u35770 \
+http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225668/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u26126 \u26143 \u22823 \u29255 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u26126 \u26143 \u22823 \u29255 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u26126 \u26143 \u22823 \u29255 \
+http://[2409:8087:1a0b:df::4005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225664/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u27426 \u20048 \u21095 \u22330 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u27426 \u20048 \u21095 \u22330 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u27426 \u20048 \u21095 \u22330 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225742/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u31934 \u21697 \u33804 \u23456 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u31934 \u21697 \u33804 \u23456 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u31934 \u21697 \u33804 \u23456 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226505/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u36229 \u32423 \u32508 \u33402 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u36229 \u32423 \u32508 \u33402 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u36229 \u32423 \u32508 \u33402 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225714/index.m3u8\
+#EXTINF:-1 tvg-name="newtv\uc0\u37329 \u29260 \u32508 \u33402 " tvg-logo="https://live.fanmingming.com/tv/NEWTV\u37329 \u29260 \u32508 \u33402 .png" group-title="\u25968 \u23383 \u39057 \u36947 ",\u37329 \u29260 \u32508 \u33402 \
+http://[2409:8087:1a01:df::7005]:80/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225666/index.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u19978 \u28023 \u26032 \u38395 \u32508 \u21512 " tvg-logo="https://live.fanmingming.com/tv/\u19978 \u35270 \u26032 \u38395 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u19978 \u28023 \u26032 \u38395 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000005/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000005&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u19978 \u28023 \u37117 \u24066 " tvg-logo="https://live.fanmingming.com/tv/\u19978 \u28023 \u37117 \u24066 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u19978 \u28023 \u37117 \u24066 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000012/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000012&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u19978 \u28023 \u22806 \u35821 " tvg-logo="https://live.fanmingming.com/tv/\u19978 \u28023 \u22806 \u35821 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u19978 \u28023 \u22806 \u35821 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000001/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000001&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u19971 \u24425 \u25103 \u21095 " tvg-logo="https://live.fanmingming.com/tv/\u19971 \u24425 \u25103 \u21095 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u19971 \u24425 \u25103 \u21095 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000010/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000010&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u20116 \u26143 \u20307 \u32946 " tvg-logo="https://live.fanmingming.com/tv/\u20116 \u26143 \u20307 \u32946 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u20116 \u26143 \u20307 \u32946 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000007/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000007&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u19996 \u26041 \u24433 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u19996 \u26041 \u24433 \u35270 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u19996 \u26041 \u24433 \u35270 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000013/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000013&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u19996 \u26041 \u36130 \u32463 " tvg-logo="https://live.fanmingming.com/tv/\u19996 \u26041 \u36130 \u32463 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u19996 \u26041 \u36130 \u32463 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000090/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000090&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u27861 \u27835 \u22825 \u22320 " tvg-logo="https://live.fanmingming.com/tv/\u27861 \u27835 \u22825 \u22320 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u27861 \u27835 \u22825 \u22320 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000014/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000014&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u31532 \u19968 \u36130 \u32463 " tvg-logo="https://live.fanmingming.com/tv/\u19978 \u28023 \u31532 \u19968 \u36130 \u32463 .png" group-title="\u19978 \u28023 \u39057 \u36947 ",\u31532 \u19968 \u36130 \u32463 \
+http://[2409:8087:5e08:24::12]:6610/000000001000/2000000002000000004/index.m3u8?stbId=3&livemode=1&HlsProfileId=&channel-id=hnbblive&Contentid=2000000002000000004&IASHttpSessionId=OTT19019320240419154124000281\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u20844 \u20849 \u26032 \u38395 " tvg-logo="https://live.fanmingming.com/tv/\u27993 \u27743 \u26032 \u38395 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u27993 \u27743 \u26032 \u38395 \
+https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u22269 \u38469 " tvg-logo="https://live.fanmingming.com/tv/\u27993 \u27743 \u22269 \u38469 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u27993 \u27743 \u22269 \u38469 \
+https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u23569 \u20799 " tvg-logo="https://live.fanmingming.com/tv/\u27993 \u27743 \u23569 \u20799 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u27993 \u27743 \u23569 \u20799 \
+https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u25945 \u31185 \u24433 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u27993 \u27743 \u25945 \u31185 \u24433 \u35270 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u27993 \u27743 \u25945 \u31185 \
+https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20043 \u27743 \u32426 \u24405 " tvg-logo="https://live.fanmingming.com/tv/\u20043 \u27743 \u35760 \u24405 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u20043 \u27743 \u32426 \u24405 \
+https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u27665 \u29983 \u20241 \u38386 " tvg-logo="https://live.fanmingming.com/tv/\u27993 \u27743 \u27665 \u29983 \u20241 \u38386 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u27993 \u27743 \u27665 \u29983 \
+https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u32463 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u27993 \u27743 \u32463 \u27982 \u29983 \u27963 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u27993 \u27743 \u32463 \u27982 \
+https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u27993 \u27743 \u38065 \u27743 \u37117 \u24066 " tvg-logo="https://live.fanmingming.com/tv/\u38065 \u27743 \u37117 \u24066 .png" group-title="\u27993 \u27743 \u39057 \u36947 ",\u27993 \u27743 \u38065 \u27743 \
+https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u32508 \u21512 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u26032 \u38395 \u32508 \u21512 .png" group-title="\u20869 \u33945 \u39057 \u36947 ",\u20869 \u33945 \u26032 \u38395 \
+https://livestream-bt.nmtv.cn/nmtv/2316general.m3u8?txSecret=173f71025a2de64458989cfb281a0a37&txTime=771E8800\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u32463 \u27982 \u29983 \u27963 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u32463 \u27982 \u29983 \u27963 .png" group-title="\u20869 \u33945 \u39057 \u36947 ",\u20869 \u33945 \u32463 \u27982 \
+https://livestream-bt.nmtv.cn/nmtv/2317general.m3u8?txSecret=8e4b7cf6a2c8a75f74aef1a8a07cef43&txTime=771E8800\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u23569 \u20799 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u23569 \u20799 .png" group-title="\u20869 \u33945 \u39057 \u36947 ",\u20869 \u33945 \u23569 \u20799 \
+https://livestream-bt.nmtv.cn/nmtv/2318general.m3u8?txSecret=ff5a1fd70ea228ee35b0d29895f37c56&txTime=771E8800\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u25991 \u20307 \u23089 \u20048 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u25991 \u20307 \u23089 \u20048 .png" group-title="\u20869 \u33945 \u39057 \u36947 ",\u20869 \u33945 \u25991 \u20307 \
+https://livestream-bt.nmtv.cn/nmtv/2319general.m3u8?txSecret=82ed51a2a4cbf85b62fec8ef2bfe4529&txTime=771E8800\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u20892 \u29287 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u20892 \u29287 .png" group-title="\u20869 \u33945 \u39057 \u36947 ",\u20869 \u33945 \u20892 \u29287 \
+https://livestream-bt.nmtv.cn/nmtv/2320general.m3u8?txSecret=b5e44fcd9473993661f17746112ad1b7&txTime=771E8800\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u33945 \u35821 \u21355 \u35270 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u33945 \u35821 \u21355 \u35270 .png" group-title="\u20869 \u33945 \u39057 \u36947 ",\u33945 \u35821 \u21355 \u35270 \
+https://livestream-bt.nmtv.cn/nmtv/2315general.m3u8?txSecret=e2b255285dd119a92c8aa5cdf00f8b84&txTime=771EF880\
+#EXTINF:-1 tvg-name="\uc0\u20869 \u33945 \u21476 \u33945 \u35821 \u25991 \u21270 " tvg-logo="https://live.fanmingming.com/tv/\u20869 \u33945 \u21476 \u33945 \u35821 \u25991 \u21270 .png" group-title="\u20869 \u33945 \u39057 \u36947 ",\u33945 \u35821 \u25991 \u21270 \
+https://livestream-bt.nmtv.cn/nmtv/2321general.m3u8?txSecret=2250268a1d326dbbc4cbf0ba32649ca5&txTime=771E8800\
+#EXTINF:-1 tvg-name="CGTN" tvg-logo="https://live.fanmingming.com/tv/CGTN.png" group-title="\uc0\u22830 \u35270 \u39057 \u36947 ",CGTN\u33521 \u35821 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63806f4f64099/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="CGTN\uc0\u32426 \u24405 " tvg-logo="https://live.fanmingming.com/tv/CGTN\u32426 \u24405 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CGTN\u35760 \u24405 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63a15d0ee63f3/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="CGTN\uc0\u20420 \u35821 " tvg-logo="https://live.fanmingming.com/tv/CGTN\u20420 \u35821 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CGTN\u20420 \u35821 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN638071d299009/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="CGTN\uc0\u27861 \u35821 " tvg-logo="https://live.fanmingming.com/tv/CGTN\u27861 \u35821 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CGTN\u27861 \u35821 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63806fb631afe/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="CGTN\uc0\u35199 \u35821 " tvg-logo="https://live.fanmingming.com/tv/CGTN\u35199 \u35821 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CGTN\u35199 \u35821 \
+http://[2409:8087:4c0a:22:1::11]:6410/170000001115/UmaiCHAN63806f81c8eb5/index.m3u8?m3u8_level=2\
+#EXTINF:-1 tvg-name="CGTN\uc0\u38463 \u35821 " tvg-logo="https://live.fanmingming.com/tv/CGTN\u38463 \u35821 .png" group-title="\u22830 \u35270 \u39057 \u36947 ",CGTN\u38463 \u35821 \
+http://livear.cgtn.com/1000a/prog_index.m3u8\
+\pard\pardeftab720\partightenfactor0
+
+\f1 \cf4 \cb1 \strokec4 \
+\
+\pard\pardeftab720\partightenfactor0
+
+\fs28 \cf4 \
+\
+\
+\pard\pardeftab720\partightenfactor0
+\cf5 \strokec5 \
+}
